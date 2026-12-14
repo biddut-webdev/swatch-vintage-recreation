@@ -1,0 +1,17 @@
+# Acceptance checklist (do not mark without checking)
+- [ ] Actual target opened or screenshots supplied, timestamp and states recorded.
+- [ ] Desktop first fold and full page at 1440x900 match measured reference.
+- [ ] Mobile first fold and full page at 390x844 match measured reference.
+- [ ] At 360px and tablet no horizontal overflow; breakpoints appropriate.
+- [ ] Header/logo, nav, headings, section order, content width, fonts and colors match observed states.
+- [ ] Image ratios/crops, footer spacing, icons and button shapes match observed reference; assets allowed or substitutes disclosed.
+- [ ] Observed dropdown/mega-menu/mobile drawer open, close, keyboard and Escape work, if applicable.
+- [ ] Observed search opens, filters local demo data or gives an honest empty state; no real requests.
+- [ ] Observed cart/wishlist opens and mock controls update UI if applicable; no live transactions.
+- [ ] Main-content controls, if present, work; no invented feature requirements.
+- [ ] Focus visible, accessible labels and usable mobile tap targets.
+- [ ] No broken image, unexpected console error or unintended external API call.
+- [ ] `npm run build` succeeds; record actual output and limitations.
+- [ ] README setup, reference link, AI tool use, mock features, asset permissions/substitutions, known gaps, no affiliation.
+- [ ] Source code/repo link and live link accessible to reviewer; check incognito.
+- [ ] Original channel confirmed; submit within 60 minutes of official start. No exact calendar deadline, timezone or submission email/form supplied.
